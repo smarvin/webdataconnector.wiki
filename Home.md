@@ -1,7 +1,4 @@
----
-title: Get Started
-layout: docs
----
+# Get Started
 
 Create a Web Data Connector (WDC) when you want to connect to a web data source from Tableau. A WDC is an HTML page
 with JavaScript code that connects to web data (for example, by means of a REST API), converts the data to a JSON format,
@@ -17,12 +14,9 @@ and passes the data to Tableau.
 
 **Upgrading from previous WDC versions**
  
-If you have connectors that were created using WDC versions 1.x or 2.x, those connectors might not work in later versions of Tableau. If you want your connector to work in later versions of Tableau, or if you want to use the features available in version 3.x of the WDC, you must to create a new connector. For information about version compatibility, see [WDC Versions]({{ site.baseurl }}\docs\wdc_library_versions). -->
+If you have connectors that were created using WDC versions 1.x or 2.x, those connectors might not work in later versions of Tableau. If you want your connector to work in later versions of Tableau, or if you want to use the features available in version 3.x of the WDC, you must to create a new connector. <!-- For information about version compatibility, see [WDC Versions]({{ site.baseurl }}\docs\wdc_library_versions). -->
 
-
------
-
-### Building a sample WDC connector
+## Building a sample WDC connector
 
 This section guides you through the process of setting up your development environment and building a sample WDC in the simulator.
 
